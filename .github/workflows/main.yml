@@ -2,9 +2,9 @@ name: NPM Package CI
 
 on:
   push:
-    branches: ["**"] # Universal coverage
+    branches: ['**'] # Universal coverage
   pull_request:
-    branches: ["**"]
+    branches: ['**']
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -32,14 +32,14 @@ jobs:
         with:
           # ✅ Use Node.js 22.18.0 or greater for guaranteed NPM 11.5.1+ compatibility
           # node-version: '22.18.0' # Latest LTS
-          node-version-file: ".nvmrc" # Use the .nvmrc file to set the Node.js version greater than or equal to 22.18.0
-          cache: "pnpm"
+          node-version-file: '.nvmrc' # Use the .nvmrc file to set the Node.js version greater than or equal to 22.18.0
+          cache: 'pnpm'
 
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+        run: pnpm ci
 
-      - name: Format package code
-        run: pnpm run format
+      - name: Check formatting
+        run: pnpm run format:check
 
       # Every rules-page example is linted with the real config: an incorrect
       # example must trigger its rule, a correct one must not. Gates the release.
