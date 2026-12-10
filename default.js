@@ -2,11 +2,11 @@ import { defineConfig } from 'eslint/config'
 
 import {
   baseConfig,
-  baseRecommendedConfig,
   baseLanguageOptions,
-  baseSettings,
-  baseRules,
   baseOverrides,
+  baseRecommendedConfig,
+  baseRules,
+  baseSettings,
 } from './base.js'
 
 export default defineConfig(

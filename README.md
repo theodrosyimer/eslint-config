@@ -473,6 +473,8 @@ Issues and pull requests are welcome. Commit messages follow [Conventional Commi
 
 | Task                                     | Command / file                                                      |
 | ---------------------------------------- | ------------------------------------------------------------------- |
+| Format this repository (oxfmt)           | `pnpm format`, checked by `pnpm format:check` in CI                 |
+| Lint this repository (oxlint)            | `pnpm lint`, checked by `pnpm lint:check`                           |
 | Check every rules-page example           | `pnpm run rules:check`                                              |
 | Check one plugin's examples              | `node scripts/rules-page/check-examples.js --only react-hooks`      |
 | Check ESLint's built-in rules only       | `node scripts/rules-page/check-examples.js --only core`             |

@@ -1,17 +1,17 @@
 import { fixupPluginRules } from '@eslint/compat'
 import pluginQuery from '@tanstack/eslint-plugin-query'
-import { defineConfig } from 'eslint/config'
 import react from 'eslint-plugin-react'
 import reactHooks from 'eslint-plugin-react-hooks'
 import reactNative from 'eslint-plugin-react-native'
+import { defineConfig } from 'eslint/config'
 
 import {
   baseConfig,
-  baseRecommendedConfig,
   baseLanguageOptions,
-  baseSettings,
-  baseRules,
   baseOverrides,
+  baseRecommendedConfig,
+  baseRules,
+  baseSettings,
 } from './base.js'
 
 // eslint-plugin-react 7.37.5 and eslint-plugin-react-native 5.0.0 still call

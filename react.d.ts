@@ -1,4 +1,4 @@
 import type { Linter } from 'eslint'
 
-declare const config: Linter.Config[]
+declare const config: Array<Linter.Config>
 export default config

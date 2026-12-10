@@ -1,17 +1,17 @@
 import { fixupPluginRules } from '@eslint/compat'
 import pluginQuery from '@tanstack/eslint-plugin-query'
-import { defineConfig } from 'eslint/config'
 import react from 'eslint-plugin-react'
 import reactHooks from 'eslint-plugin-react-hooks'
+import { defineConfig } from 'eslint/config'
 import globals from 'globals'
 
 import {
   baseConfig,
-  baseRecommendedConfig,
   baseLanguageOptions,
-  baseSettings,
-  baseRules,
   baseOverrides,
+  baseRecommendedConfig,
+  baseRules,
+  baseSettings,
 } from './base.js'
 
 // Web-only React: the React config without eslint-plugin-react-native, its
