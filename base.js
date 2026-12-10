@@ -1,10 +1,10 @@
 import eslint from '@eslint/js'
-import tseslint from 'typescript-eslint'
-import tsParser from '@typescript-eslint/parser'
-import globals from 'globals'
+import stylistic from '@stylistic/eslint-plugin'
+import * as tsParser from '@typescript-eslint/parser'
 import eslintConfigPrettier from 'eslint-config-prettier/flat'
 import { importX } from 'eslint-plugin-import-x'
-import stylistic from '@stylistic/eslint-plugin'
+import globals from 'globals'
+import { configs as tseslintConfigs } from 'typescript-eslint'
 
 export const baseConfig = {
   ignores: [
@@ -237,7 +237,7 @@ export const baseOverrides = [
     // JavaScript-specific overrides
     files: ['**/*.js', '**/*.cjs', '**/*.mjs'],
     rules: {
-      ...tseslint.configs.disableTypeChecked.rules,
+      ...tseslintConfigs.disableTypeChecked.rules,
       ...importX.flatConfigs.recommended.rules,
     },
   },
@@ -277,8 +277,8 @@ export const baseOverrides = [
 
 export const baseRecommendedConfig = [
   eslint.configs.recommended,
-  tseslint.configs.recommendedTypeChecked,
-  tseslint.configs.stylisticTypeChecked,
+  tseslintConfigs.recommendedTypeChecked,
+  tseslintConfigs.stylisticTypeChecked,
   importX.flatConfigs.recommended,
   importX.flatConfigs.typescript,
   importX.flatConfigs.react,
