@@ -1,5 +1,7 @@
 # Changelog
 
+## [3.2.1](https://github.com/theodrosyimer/eslint-config/compare/3.2.0...3.2.1) (2026-12-10)
+
 ## [3.2.0](https://github.com/theodrosyimer/eslint-config/compare/3.1.1...3.2.0) (2026-11-14)
 
 ### ✨ Features
