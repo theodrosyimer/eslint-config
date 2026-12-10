@@ -64,7 +64,6 @@
   "scripts": {
     "format": "prettier --write . --ignore-path .gitignore --ignore-path .prettierignore",
     "format:check": "prettier --check . --ignore-path .gitignore --ignore-path .prettierignore",
-    "prepare": "git config core.hooksPath .githooks",
     "release": "release-it",
     "release:dry": "release-it --dry-run",
     "release:first-publish": "release-it-config publish",

@@ -1,8 +1,0 @@
-#!/bin/sh
-# The checks the CI workflow "NPM Package CI" runs, before a commit rather than after a push:
-# a commit CI would refuse never reaches main, where it would skip the release chained after CI.
-# Written by release-it-config setup; .githooks/pre-commit is the project's own to change.
-# Enabled by package.json's "prepare", which `pnpm install` runs.
-set -e
-pnpm run format:check
-exec pnpm run rules:check
