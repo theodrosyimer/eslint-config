@@ -19,6 +19,8 @@ overrides:
   picomatch@>=4.0.0 <4.0.4: '>=4.0.4'
   undici@<6.24.0: '>=6.24.0'
   undici@>=6.0.0 <6.24.0: '>=6.24.0'
-minimumReleaseAge: 1440
+minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
   - '@thyi/*'
+  - "@types/node"
+  - typescript
