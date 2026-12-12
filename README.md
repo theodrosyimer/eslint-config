@@ -115,10 +115,10 @@ export default config
 ```
 
 ```js
-// eslint.config.js — any of the above in a Turborepo package: add turboAddon last
-import { defineConfig } from 'eslint/config'
 import config from '@thyi/eslint-config/react-web'
 import { turboAddon } from '@thyi/eslint-config/turbo'
+// eslint.config.js — any of the above in a Turborepo package: add turboAddon last
+import { defineConfig } from 'eslint/config'
 
 export default defineConfig(...config, ...turboAddon)
 ```
@@ -401,9 +401,9 @@ The TypeScript resolver checks the `@repo/source` export condition first, before
 ### Overriding Rules
 
 ```js
+import baseConfig from '@thyi/eslint-config'
 // Default config
 import { defineConfig } from 'eslint/config'
-import baseConfig from '@thyi/eslint-config'
 
 export default defineConfig(...baseConfig, {
   rules: {
@@ -414,9 +414,9 @@ export default defineConfig(...baseConfig, {
 ```
 
 ```js
+import baseConfig from '@thyi/eslint-config/react'
 // React config
 import { defineConfig } from 'eslint/config'
-import baseConfig from '@thyi/eslint-config/react'
 
 export default defineConfig(...baseConfig, {
   rules: {
@@ -431,8 +431,8 @@ export default defineConfig(...baseConfig, {
 `projectService` already allows root-level `*.config.js`, `*.config.ts` and `*.config.mjs` files that are not in any tsconfig. To allow other files, set `allowDefaultProject` yourself. Your list replaces the default list, so keep its entries:
 
 ```js
-import { defineConfig } from 'eslint/config'
 import baseConfig from '@thyi/eslint-config'
+import { defineConfig } from 'eslint/config'
 
 export default defineConfig(...baseConfig, {
   languageOptions: {
