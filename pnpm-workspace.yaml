@@ -22,5 +22,5 @@ overrides:
 minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
   - '@thyi/*'
-  - "@types/node"
+  - '@types/node'
   - typescript
