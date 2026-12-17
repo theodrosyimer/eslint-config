@@ -184,12 +184,7 @@ Example `tsconfig.json`:
 ### Package.json Scripts
 
 ```json
-{
-  "scripts": {
-    "lint:fix": "eslint . --fix",
-    "lint:check": "eslint . --max-warnings 0"
-  }
-}
+{ "scripts": { "lint:fix": "eslint . --fix", "lint:check": "eslint . --max-warnings 0" } }
 ```
 
 Most rules report as errors. A few report as warnings (listed below), so use `--max-warnings 0` if CI should fail on those too.
@@ -203,9 +198,7 @@ Most rules report as errors. A few report as warnings (listed below), so use `--
 {
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit"
-  }
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" }
 }
 ```
 
@@ -419,10 +412,7 @@ import baseConfig from '@thyi/eslint-config/react'
 import { defineConfig } from 'eslint/config'
 
 export default defineConfig(...baseConfig, {
-  rules: {
-    'no-console': 'error',
-    'react-native/no-inline-styles': 'off',
-  },
+  rules: { 'no-console': 'error', 'react-native/no-inline-styles': 'off' },
 })
 ```
 

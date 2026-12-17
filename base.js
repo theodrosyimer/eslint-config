@@ -28,16 +28,12 @@ export const baseConfig = {
 }
 
 export const baseLanguageOptions = {
-  globals: {
-    ...globals.node,
-  },
+  globals: { ...globals.node },
   parser: tsParser,
   ecmaVersion: 'latest',
   sourceType: 'module',
   parserOptions: {
-    projectService: {
-      allowDefaultProject: ['*.config.js', '*.config.ts', '*.config.mjs'],
-    },
+    projectService: { allowDefaultProject: ['*.config.js', '*.config.ts', '*.config.mjs'] },
   },
 }
 
@@ -67,13 +63,7 @@ export const baseSettings = {
 }
 
 export const baseRules = {
-  eqeqeq: [
-    'error',
-    'always',
-    {
-      null: 'ignore',
-    },
-  ],
+  eqeqeq: ['error', 'always', { null: 'ignore' }],
   'no-await-in-loop': 'off',
   'no-use-before-define': ['error', { functions: false }],
   // A function is led by a verb, never named `xxxOf` (the naming-conventions
@@ -95,12 +85,7 @@ export const baseRules = {
       message: 'A function is led by a verb, never named xxxOf: outcomeOf → getOutcome.',
     })),
   ],
-  'preserve-caught-error': [
-    'error',
-    {
-      requireCatchParameter: true,
-    },
-  ],
+  'preserve-caught-error': ['error', { requireCatchParameter: true }],
   '@typescript-eslint/consistent-type-definitions': 'off',
   '@typescript-eslint/method-signature-style': 'error',
   '@typescript-eslint/no-explicit-any': 'error',
@@ -112,20 +97,8 @@ export const baseRules = {
   // introduced 40 TS4111 errors during the conversion
   'dot-notation': 'off',
   '@typescript-eslint/dot-notation': 'off',
-  '@typescript-eslint/no-extraneous-class': [
-    'warn',
-    {
-      allowEmpty: true,
-    },
-  ],
-  '@typescript-eslint/no-misused-promises': [
-    'error',
-    {
-      checksVoidReturn: {
-        attributes: false,
-      },
-    },
-  ],
+  '@typescript-eslint/no-extraneous-class': ['warn', { allowEmpty: true }],
+  '@typescript-eslint/no-misused-promises': ['error', { checksVoidReturn: { attributes: false } }],
   // The non-null assertion `!` is banned, along with the three ways round it.
   // `!` asserts something no test can fail on: it silences the checker at one
   // expression and leaves nothing behind that would notice when the assumption
@@ -153,10 +126,7 @@ export const baseRules = {
   '@typescript-eslint/no-unnecessary-condition': 'error',
   '@typescript-eslint/no-unused-vars': [
     'error',
-    {
-      argsIgnorePattern: '^_',
-      varsIgnorePattern: '^_',
-    },
+    { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
   ],
   '@typescript-eslint/no-unsafe-argument': 'warn',
   '@typescript-eslint/require-await': 'off',
@@ -168,49 +138,21 @@ export const baseRules = {
     { blankLine: 'always', prev: '*', next: 'if' },
     { blankLine: 'never', prev: '*', next: ['case', 'default'] },
   ],
-  'sort-imports': [
-    'error',
-    {
-      ignoreDeclarationSort: true,
-    },
-  ],
+  'sort-imports': ['error', { ignoreDeclarationSort: true }],
   'import-x/order': [
     'error',
     {
       groups: [['builtin'], ['external'], ['internal'], ['parent', 'sibling', 'index']],
       pathGroups: [
-        {
-          pattern: '@/**',
-          group: 'internal',
-          position: 'after',
-        },
-        {
-          pattern: '#/**',
-          group: 'internal',
-          position: 'after',
-        },
-        {
-          pattern: '~/**',
-          group: 'internal',
-          position: 'after',
-        },
-        {
-          pattern: '@docker/**',
-          group: 'internal',
-          position: 'after',
-        },
-        {
-          pattern: '@scripts/**',
-          group: 'internal',
-          position: 'after',
-        },
+        { pattern: '@/**', group: 'internal', position: 'after' },
+        { pattern: '#/**', group: 'internal', position: 'after' },
+        { pattern: '~/**', group: 'internal', position: 'after' },
+        { pattern: '@docker/**', group: 'internal', position: 'after' },
+        { pattern: '@scripts/**', group: 'internal', position: 'after' },
       ],
       pathGroupsExcludedImportTypes: ['builtin'],
       'newlines-between': 'always',
-      alphabetize: {
-        order: 'asc',
-        caseInsensitive: true,
-      },
+      alphabetize: { order: 'asc', caseInsensitive: true },
     },
   ],
 }
@@ -219,11 +161,7 @@ export const baseOverrides = [
   {
     // Test-specific overrides
     files: ['tests/**/*.ts', '**/*spec.ts', '**/*test.ts'],
-    languageOptions: {
-      globals: {
-        ...globals.jest,
-      },
-    },
+    languageOptions: { globals: { ...globals.jest } },
     rules: {
       '@typescript-eslint/no-explicit-any': 'warn',
       '@typescript-eslint/no-unsafe-argument': 'off',
@@ -253,9 +191,7 @@ export const baseOverrides = [
     // Deliberately NOT extended to tests: a cast in a test is usually a fixture
     // that should be typed, not interop.
     files: ['**/infrastructure/**/*.ts', '**/infrastructure/**/*.tsx'],
-    rules: {
-      '@typescript-eslint/consistent-type-assertions': 'off',
-    },
+    rules: { '@typescript-eslint/consistent-type-assertions': 'off' },
   },
   {
     // A port that IS a library's interface. Every port is an interface named
@@ -284,9 +220,5 @@ export const baseRecommendedConfig = [
   importX.flatConfigs.react,
   importX.flatConfigs['react-native'],
   eslintConfigPrettier,
-  {
-    plugins: {
-      '@stylistic': stylistic,
-    },
-  },
+  { plugins: { '@stylistic': stylistic } },
 ]

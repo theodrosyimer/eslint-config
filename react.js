@@ -23,18 +23,11 @@ const fixedReactNative = fixupPluginRules(reactNative)
 export default defineConfig(
   baseConfig,
   ...baseRecommendedConfig,
-  {
-    ...react.configs.flat.recommended,
-    plugins: {
-      react: fixedReact,
-    },
-  },
+  { ...react.configs.flat.recommended, plugins: { react: fixedReact } },
   reactHooks.configs.flat['recommended-latest'],
   ...pluginQuery.configs['flat/recommended'],
   {
-    plugins: {
-      'react-native': fixedReactNative,
-    },
+    plugins: { 'react-native': fixedReactNative },
     languageOptions: {
       ...baseLanguageOptions,
       globals: {
@@ -42,12 +35,7 @@ export default defineConfig(
         ...reactNative.environments['react-native'].globals,
       },
     },
-    settings: {
-      ...baseSettings,
-      react: {
-        version: 'detect',
-      },
-    },
+    settings: { ...baseSettings, react: { version: 'detect' } },
     rules: {
       ...baseRules,
       '@typescript-eslint/no-floating-promises': [
@@ -100,9 +88,7 @@ export default defineConfig(
         'react-native/no-inline-styles': 'warn',
         'react-native/no-raw-text': [
           'warn',
-          {
-            skip: ['TextInput', 'ThemedText', 'ThemedView', 'ButtonText', 'Button.Text'],
-          },
+          { skip: ['TextInput', 'ThemedText', 'ThemedView', 'ButtonText', 'Button.Text'] },
         ],
       },
     },

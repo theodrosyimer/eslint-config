@@ -22,28 +22,15 @@ const fixedReact = fixupPluginRules(react)
 export default defineConfig(
   baseConfig,
   ...baseRecommendedConfig,
-  {
-    ...react.configs.flat.recommended,
-    plugins: {
-      react: fixedReact,
-    },
-  },
+  { ...react.configs.flat.recommended, plugins: { react: fixedReact } },
   reactHooks.configs.flat['recommended-latest'],
   ...pluginQuery.configs['flat/recommended'],
   {
     languageOptions: {
       ...baseLanguageOptions,
-      globals: {
-        ...baseLanguageOptions.globals,
-        ...globals.browser,
-      },
+      globals: { ...baseLanguageOptions.globals, ...globals.browser },
     },
-    settings: {
-      ...baseSettings,
-      react: {
-        version: 'detect',
-      },
-    },
+    settings: { ...baseSettings, react: { version: 'detect' } },
     rules: {
       ...baseRules,
       '@typescript-eslint/no-floating-promises': [
@@ -57,19 +44,12 @@ export default defineConfig(
       ],
       '@typescript-eslint/no-require-imports': [
         'error',
-        {
-          allow: ['@/scripts/*', 'tailwindcss-animate', 'package.json', 'node:', 'zod', 'dotenv'],
-        },
+        { allow: ['@/scripts/*', 'tailwindcss-animate', 'package.json', 'node:', 'zod', 'dotenv'] },
       ],
     },
   },
   [
     ...baseOverrides,
-    {
-      files: ['**/*.tsx', '**/*.jsx'],
-      rules: {
-        'react/react-in-jsx-scope': 'off',
-      },
-    },
+    { files: ['**/*.tsx', '**/*.jsx'], rules: { 'react/react-in-jsx-scope': 'off' } },
   ],
 )
