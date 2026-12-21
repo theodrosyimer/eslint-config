@@ -96,7 +96,7 @@
     "@commitlint/cli": "21.3.0",
     "@release-it/conventional-changelog": "12.0.2",
     "@tanstack/react-query": "^5.104.2",
-    "@thyi/oxc-config": "4.6.3",
+    "@thyi/oxc-config": "4.9.0",
     "@thyi/release-it-config": "2.0.0",
     "@types/react-dom": "~19.2.7",
     "eslint": "^10.12.0",
