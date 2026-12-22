@@ -40,7 +40,7 @@ details.options { margin: 4px 0; }
 <main>
 <header>
 <h1>@thyi/eslint-config — rules</h1>
-<p class="muted">180 rules enabled across the configs, 63 auto-fixable. Generated from the configs themselves; every example is linted in CI with the config shown.</p>
+<p class="muted">180 rules enabled across the configs, 62 auto-fixable. Generated from the configs themselves; every example is linted in CI with the config shown.</p>
 <input id="search" type="search" placeholder="Filter rules by name or description" aria-label="Filter rules">
 </header>
 <nav aria-label="Plugins"><a href="#plugin-stylistic">@stylistic (1)</a><a href="#plugin-tanstack-query">@tanstack/query (7)</a><a href="#plugin-typescript-eslint">@typescript-eslint (66)</a><a href="#plugin-eslint">eslint (52)</a><a href="#plugin-import-x">import-x (8)</a><a href="#plugin-react">react (21)</a><a href="#plugin-react-hooks">react-hooks (17)</a><a href="#plugin-react-native">react-native (7)</a><a href="#plugin-turbo">turbo (1)</a></nav>
@@ -109,7 +109,7 @@ details.options { margin: 4px 0; }
 <article class="rule" id="tanstack-query-exhaustive-deps" data-search="@tanstack/query/exhaustive-deps exhaustive deps rule for usequery">
 <h3><a href="https://tanstack.com/query/latest/docs/eslint/exhaustive-deps">@tanstack/query/exhaustive-deps</a></h3>
 <p>Exhaustive deps rule for useQuery</p>
-<p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
+<p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev">—</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev">—</td></tr></tbody></table>
 
 <div class="tabs">
@@ -336,7 +336,7 @@ export function Providers({ children }: { children: ReactNode }) {
 </article></section>
 <section><h2 id="plugin-typescript-eslint">@typescript-eslint</h2>
 <article class="rule" id="typescript-eslint-adjacent-overload-signatures" data-search="@typescript-eslint/adjacent-overload-signatures require that function overload signatures be consecutive">
-<h3><a href="https://typescript-eslint.io/rules/adjacent-overload-signatures">@typescript-eslint/adjacent-overload-signatures</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/adjacent-overload-signatures/">@typescript-eslint/adjacent-overload-signatures</a></h3>
 <p>Require that function overload signatures be consecutive</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -361,7 +361,7 @@ export function Providers({ children }: { children: ReactNode }) {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-array-type" data-search="@typescript-eslint/array-type require consistently using either `t[]` or `array&lt;t&gt;` for arrays">
-<h3><a href="https://typescript-eslint.io/rules/array-type">@typescript-eslint/array-type</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/array-type/">@typescript-eslint/array-type</a></h3>
 <p>Require consistently using either `T[]` or `Array&lt;T&gt;` for arrays</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -380,7 +380,7 @@ export function Providers({ children }: { children: ReactNode }) {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-await-thenable" data-search="@typescript-eslint/await-thenable disallow awaiting a value that is not a thenable">
-<h3><a href="https://typescript-eslint.io/rules/await-thenable">@typescript-eslint/await-thenable</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/await-thenable/">@typescript-eslint/await-thenable</a></h3>
 <p>Disallow awaiting a value that is not a Thenable</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -409,7 +409,7 @@ export async function greet(): Promise&lt;string&gt; {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-ban-ts-comment" data-search="@typescript-eslint/ban-ts-comment disallow `@ts-&lt;directive&gt;` comments or require descriptions after directives">
-<h3><a href="https://typescript-eslint.io/rules/ban-ts-comment">@typescript-eslint/ban-ts-comment</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/ban-ts-comment/">@typescript-eslint/ban-ts-comment</a></h3>
 <p>Disallow `@ts-&lt;directive&gt;` comments or require descriptions after directives</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -428,7 +428,7 @@ export const port: number = process.env['PORT']
 </div>
 </article>
 <article class="rule" id="typescript-eslint-ban-tslint-comment" data-search="@typescript-eslint/ban-tslint-comment disallow `// tslint:&lt;rule-flag&gt;` comments">
-<h3><a href="https://typescript-eslint.io/rules/ban-tslint-comment">@typescript-eslint/ban-tslint-comment</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/ban-tslint-comment/">@typescript-eslint/ban-tslint-comment</a></h3>
 <p>Disallow `// tslint:&lt;rule-flag&gt;` comments</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -446,7 +446,7 @@ export const log = (message: string): void =&gt; console.log(message)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-class-literal-property-style" data-search="@typescript-eslint/class-literal-property-style enforce that literals on classes are exposed in a consistent style">
-<h3><a href="https://typescript-eslint.io/rules/class-literal-property-style">@typescript-eslint/class-literal-property-style</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/class-literal-property-style/">@typescript-eslint/class-literal-property-style</a></h3>
 <p>Enforce that literals on classes are exposed in a consistent style</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -469,7 +469,7 @@ export const log = (message: string): void =&gt; console.log(message)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-consistent-generic-constructors" data-search="@typescript-eslint/consistent-generic-constructors enforce specifying generic type arguments on type annotation or constructor name of a constructor call">
-<h3><a href="https://typescript-eslint.io/rules/consistent-generic-constructors">@typescript-eslint/consistent-generic-constructors</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/consistent-generic-constructors/">@typescript-eslint/consistent-generic-constructors</a></h3>
 <p>Enforce specifying generic type arguments on type annotation or constructor name of a constructor call</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -486,7 +486,7 @@ export const log = (message: string): void =&gt; console.log(message)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-consistent-indexed-object-style" data-search="@typescript-eslint/consistent-indexed-object-style require or disallow the `record` type">
-<h3><a href="https://typescript-eslint.io/rules/consistent-indexed-object-style">@typescript-eslint/consistent-indexed-object-style</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/consistent-indexed-object-style/">@typescript-eslint/consistent-indexed-object-style</a></h3>
 <p>Require or disallow the `Record` type</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -503,7 +503,7 @@ export const log = (message: string): void =&gt; console.log(message)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-consistent-type-assertions" data-search="@typescript-eslint/consistent-type-assertions enforce consistent usage of type assertions">
-<h3><a href="https://typescript-eslint.io/rules/consistent-type-assertions">@typescript-eslint/consistent-type-assertions</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/consistent-type-assertions/">@typescript-eslint/consistent-type-assertions</a></h3>
 <p>Enforce consistent usage of type assertions</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -526,7 +526,7 @@ export const user = { name: 'Ada' } as User
 </div>
 </article>
 <article class="rule" id="typescript-eslint-method-signature-style" data-search="@typescript-eslint/method-signature-style enforce using a particular method signature syntax">
-<h3><a href="https://typescript-eslint.io/rules/method-signature-style">@typescript-eslint/method-signature-style</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/method-signature-style/">@typescript-eslint/method-signature-style</a></h3>
 <p>Enforce using a particular method signature syntax</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -547,7 +547,7 @@ export const user = { name: 'Ada' } as User
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-array-constructor" data-search="@typescript-eslint/no-array-constructor disallow generic `array` constructors">
-<h3><a href="https://typescript-eslint.io/rules/no-array-constructor">@typescript-eslint/no-array-constructor</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-array-constructor/">@typescript-eslint/no-array-constructor</a></h3>
 <p>Disallow generic `Array` constructors</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -564,7 +564,7 @@ export const user = { name: 'Ada' } as User
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-array-delete" data-search="@typescript-eslint/no-array-delete disallow using the `delete` operator on array values">
-<h3><a href="https://typescript-eslint.io/rules/no-array-delete">@typescript-eslint/no-array-delete</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-array-delete/">@typescript-eslint/no-array-delete</a></h3>
 <p>Disallow using the `delete` operator on array values</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -585,7 +585,7 @@ export const user = { name: 'Ada' } as User
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-base-to-string" data-search="@typescript-eslint/no-base-to-string require `.tostring()` and `.tolocalestring()` to only be called on objects which provide useful information when stringified">
-<h3><a href="https://typescript-eslint.io/rules/no-base-to-string">@typescript-eslint/no-base-to-string</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-base-to-string/">@typescript-eslint/no-base-to-string</a></h3>
 <p>Require `.toString()` and `.toLocaleString()` to only be called on objects which provide useful information when stringified</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -606,7 +606,7 @@ export const label = String(options)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-confusing-non-null-assertion" data-search="@typescript-eslint/no-confusing-non-null-assertion disallow non-null assertion in locations that may be confusing">
-<h3><a href="https://typescript-eslint.io/rules/no-confusing-non-null-assertion">@typescript-eslint/no-confusing-non-null-assertion</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-confusing-non-null-assertion/">@typescript-eslint/no-confusing-non-null-assertion</a></h3>
 <p>Disallow non-null assertion in locations that may be confusing</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -627,7 +627,7 @@ export const label = String(options)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-duplicate-enum-values" data-search="@typescript-eslint/no-duplicate-enum-values disallow duplicate enum member values">
-<h3><a href="https://typescript-eslint.io/rules/no-duplicate-enum-values">@typescript-eslint/no-duplicate-enum-values</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-duplicate-enum-values/">@typescript-eslint/no-duplicate-enum-values</a></h3>
 <p>Disallow duplicate enum member values</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -650,7 +650,7 @@ export const label = String(options)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-duplicate-type-constituents" data-search="@typescript-eslint/no-duplicate-type-constituents disallow duplicate constituents of union or intersection types">
-<h3><a href="https://typescript-eslint.io/rules/no-duplicate-type-constituents">@typescript-eslint/no-duplicate-type-constituents</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-duplicate-type-constituents/">@typescript-eslint/no-duplicate-type-constituents</a></h3>
 <p>Disallow duplicate constituents of union or intersection types</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -667,7 +667,7 @@ export const label = String(options)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-empty-function" data-search="@typescript-eslint/no-empty-function disallow empty functions">
-<h3><a href="https://typescript-eslint.io/rules/no-empty-function">@typescript-eslint/no-empty-function</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-empty-function/">@typescript-eslint/no-empty-function</a></h3>
 <p>Disallow empty functions</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -688,7 +688,7 @@ export const label = String(options)
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-empty-object-type" data-search="@typescript-eslint/no-empty-object-type disallow accidentally using the &quot;empty object&quot; type">
-<h3><a href="https://typescript-eslint.io/rules/no-empty-object-type">@typescript-eslint/no-empty-object-type</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-empty-object-type/">@typescript-eslint/no-empty-object-type</a></h3>
 <p>Disallow accidentally using the &quot;empty object&quot; type</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -709,7 +709,7 @@ export interface AdminProps extends UserProps {}
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-explicit-any" data-search="@typescript-eslint/no-explicit-any disallow the `any` type">
-<h3><a href="https://typescript-eslint.io/rules/no-explicit-any">@typescript-eslint/no-explicit-any</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-explicit-any/">@typescript-eslint/no-explicit-any</a></h3>
 <p>Disallow the `any` type</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -730,7 +730,7 @@ export interface AdminProps extends UserProps {}
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-extra-non-null-assertion" data-search="@typescript-eslint/no-extra-non-null-assertion disallow extra non-null assertions">
-<h3><a href="https://typescript-eslint.io/rules/no-extra-non-null-assertion">@typescript-eslint/no-extra-non-null-assertion</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-extra-non-null-assertion/">@typescript-eslint/no-extra-non-null-assertion</a></h3>
 <p>Disallow extra non-null assertions</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -751,7 +751,7 @@ export interface AdminProps extends UserProps {}
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-extraneous-class" data-search="@typescript-eslint/no-extraneous-class disallow classes used as namespaces">
-<h3><a href="https://typescript-eslint.io/rules/no-extraneous-class">@typescript-eslint/no-extraneous-class</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-extraneous-class/">@typescript-eslint/no-extraneous-class</a></h3>
 <p>Disallow classes used as namespaces</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-warn">warn</td><td class="sev sev-warn">warn</td><td class="sev sev-warn">warn</td><td class="sev sev-warn">warn</td></tr></tbody></table>
@@ -776,7 +776,7 @@ export interface AdminProps extends UserProps {}
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-floating-promises" data-search="@typescript-eslint/no-floating-promises require promise-like statements to be handled appropriately">
-<h3><a href="https://typescript-eslint.io/rules/no-floating-promises">@typescript-eslint/no-floating-promises</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-floating-promises/">@typescript-eslint/no-floating-promises</a></h3>
 <p>Require Promise-like statements to be handled appropriately</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -840,7 +840,7 @@ export function submit(): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-for-in-array" data-search="@typescript-eslint/no-for-in-array disallow iterating over an array with a for-in loop">
-<h3><a href="https://typescript-eslint.io/rules/no-for-in-array">@typescript-eslint/no-for-in-array</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-for-in-array/">@typescript-eslint/no-for-in-array</a></h3>
 <p>Disallow iterating over an array with a for-in loop</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -873,7 +873,7 @@ export function submit(): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-implied-eval" data-search="@typescript-eslint/no-implied-eval disallow the use of `eval()`-like functions">
-<h3><a href="https://typescript-eslint.io/rules/no-implied-eval">@typescript-eslint/no-implied-eval</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-implied-eval/">@typescript-eslint/no-implied-eval</a></h3>
 <p>Disallow the use of `eval()`-like functions</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -894,7 +894,7 @@ export function submit(): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-inferrable-types" data-search="@typescript-eslint/no-inferrable-types disallow explicit type declarations for variables or parameters initialized to a number, string, or boolean">
-<h3><a href="https://typescript-eslint.io/rules/no-inferrable-types">@typescript-eslint/no-inferrable-types</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-inferrable-types/">@typescript-eslint/no-inferrable-types</a></h3>
 <p>Disallow explicit type declarations for variables or parameters initialized to a number, string, or boolean</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -911,7 +911,7 @@ export function submit(): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-misused-new" data-search="@typescript-eslint/no-misused-new enforce valid definition of `new` and `constructor`">
-<h3><a href="https://typescript-eslint.io/rules/no-misused-new">@typescript-eslint/no-misused-new</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-misused-new/">@typescript-eslint/no-misused-new</a></h3>
 <p>Enforce valid definition of `new` and `constructor`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -934,7 +934,7 @@ export function submit(): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-misused-promises" data-search="@typescript-eslint/no-misused-promises disallow promises in places not designed to handle them">
-<h3><a href="https://typescript-eslint.io/rules/no-misused-promises">@typescript-eslint/no-misused-promises</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-misused-promises/">@typescript-eslint/no-misused-promises</a></h3>
 <p>Disallow Promises in places not designed to handle them</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -971,7 +971,7 @@ export function access(): string {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-namespace" data-search="@typescript-eslint/no-namespace disallow typescript namespaces">
-<h3><a href="https://typescript-eslint.io/rules/no-namespace">@typescript-eslint/no-namespace</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-namespace/">@typescript-eslint/no-namespace</a></h3>
 <p>Disallow TypeScript namespaces</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -990,7 +990,7 @@ export function access(): string {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-non-null-asserted-nullish-coalescing" data-search="@typescript-eslint/no-non-null-asserted-nullish-coalescing disallow non-null assertions in the left operand of a nullish coalescing operator">
-<h3><a href="https://typescript-eslint.io/rules/no-non-null-asserted-nullish-coalescing">@typescript-eslint/no-non-null-asserted-nullish-coalescing</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-non-null-asserted-nullish-coalescing/">@typescript-eslint/no-non-null-asserted-nullish-coalescing</a></h3>
 <p>Disallow non-null assertions in the left operand of a nullish coalescing operator</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1011,7 +1011,7 @@ export const display = (user: User): string =&gt; user.nickname! ?? 'Anonymous'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-non-null-asserted-optional-chain" data-search="@typescript-eslint/no-non-null-asserted-optional-chain disallow non-null assertions after an optional chain expression">
-<h3><a href="https://typescript-eslint.io/rules/no-non-null-asserted-optional-chain">@typescript-eslint/no-non-null-asserted-optional-chain</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-non-null-asserted-optional-chain/">@typescript-eslint/no-non-null-asserted-optional-chain</a></h3>
 <p>Disallow non-null assertions after an optional chain expression</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1036,7 +1036,7 @@ export function cityOf(user: User): string {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-non-null-assertion" data-search="@typescript-eslint/no-non-null-assertion disallow non-null assertions using the `!` postfix operator">
-<h3><a href="https://typescript-eslint.io/rules/no-non-null-assertion">@typescript-eslint/no-non-null-assertion</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-non-null-assertion/">@typescript-eslint/no-non-null-assertion</a></h3>
 <p>Disallow non-null assertions using the `!` postfix operator</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1057,7 +1057,7 @@ export function cityOf(user: User): string {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-redundant-type-constituents" data-search="@typescript-eslint/no-redundant-type-constituents disallow members of unions and intersections that do nothing or override type information">
-<h3><a href="https://typescript-eslint.io/rules/no-redundant-type-constituents">@typescript-eslint/no-redundant-type-constituents</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-redundant-type-constituents/">@typescript-eslint/no-redundant-type-constituents</a></h3>
 <p>Disallow members of unions and intersections that do nothing or override type information</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1074,7 +1074,7 @@ export function cityOf(user: User): string {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-require-imports" data-search="@typescript-eslint/no-require-imports disallow invocation of `require()`">
-<h3><a href="https://typescript-eslint.io/rules/no-require-imports">@typescript-eslint/no-require-imports</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-require-imports/">@typescript-eslint/no-require-imports</a></h3>
 <p>Disallow invocation of `require()`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1125,7 +1125,7 @@ export const read = (file: string): string =&gt; fs.readFileSync(file, 'utf8')
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-this-alias" data-search="@typescript-eslint/no-this-alias disallow aliasing `this`">
-<h3><a href="https://typescript-eslint.io/rules/no-this-alias">@typescript-eslint/no-this-alias</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-this-alias/">@typescript-eslint/no-this-alias</a></h3>
 <p>Disallow aliasing `this`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1160,7 +1160,7 @@ export const read = (file: string): string =&gt; fs.readFileSync(file, 'utf8')
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unnecessary-condition" data-search="@typescript-eslint/no-unnecessary-condition disallow conditionals where the type is always truthy or always falsy">
-<h3><a href="https://typescript-eslint.io/rules/no-unnecessary-condition">@typescript-eslint/no-unnecessary-condition</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unnecessary-condition/">@typescript-eslint/no-unnecessary-condition</a></h3>
 <p>Disallow conditionals where the type is always truthy or always falsy</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1181,7 +1181,7 @@ export const read = (file: string): string =&gt; fs.readFileSync(file, 'utf8')
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unnecessary-type-assertion" data-search="@typescript-eslint/no-unnecessary-type-assertion disallow type assertions that do not change the type of an expression">
-<h3><a href="https://typescript-eslint.io/rules/no-unnecessary-type-assertion">@typescript-eslint/no-unnecessary-type-assertion</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unnecessary-type-assertion/">@typescript-eslint/no-unnecessary-type-assertion</a></h3>
 <p>Disallow type assertions that do not change the type of an expression</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1202,7 +1202,7 @@ export const read = (file: string): string =&gt; fs.readFileSync(file, 'utf8')
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unnecessary-type-constraint" data-search="@typescript-eslint/no-unnecessary-type-constraint disallow unnecessary constraints on generic types">
-<h3><a href="https://typescript-eslint.io/rules/no-unnecessary-type-constraint">@typescript-eslint/no-unnecessary-type-constraint</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unnecessary-type-constraint/">@typescript-eslint/no-unnecessary-type-constraint</a></h3>
 <p>Disallow unnecessary constraints on generic types</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1223,7 +1223,7 @@ export const read = (file: string): string =&gt; fs.readFileSync(file, 'utf8')
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-argument" data-search="@typescript-eslint/no-unsafe-argument disallow calling a function with a value with type `any`">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-argument">@typescript-eslint/no-unsafe-argument</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-argument/">@typescript-eslint/no-unsafe-argument</a></h3>
 <p>Disallow calling a function with a value with type `any`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-warn">warn</td><td class="sev sev-warn">warn</td><td class="sev sev-warn">warn</td><td class="sev sev-warn">warn</td></tr></tbody></table>
@@ -1252,7 +1252,7 @@ export function handle(body: string): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-assignment" data-search="@typescript-eslint/no-unsafe-assignment disallow assigning a value with type `any` to variables and properties">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-assignment">@typescript-eslint/no-unsafe-assignment</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-assignment/">@typescript-eslint/no-unsafe-assignment</a></h3>
 <p>Disallow assigning a value with type `any` to variables and properties</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1277,7 +1277,7 @@ export function handle(body: string): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-call" data-search="@typescript-eslint/no-unsafe-call disallow calling a value with type `any`">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-call">@typescript-eslint/no-unsafe-call</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-call/">@typescript-eslint/no-unsafe-call</a></h3>
 <p>Disallow calling a value with type `any`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1300,7 +1300,7 @@ export function run(plugin: Plugin): void {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-declaration-merging" data-search="@typescript-eslint/no-unsafe-declaration-merging disallow unsafe declaration merging">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-declaration-merging">@typescript-eslint/no-unsafe-declaration-merging</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-declaration-merging/">@typescript-eslint/no-unsafe-declaration-merging</a></h3>
 <p>Disallow unsafe declaration merging</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1330,7 +1330,7 @@ export class User {
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-enum-comparison" data-search="@typescript-eslint/no-unsafe-enum-comparison disallow comparing an enum value with a non-enum value">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-enum-comparison">@typescript-eslint/no-unsafe-enum-comparison</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-enum-comparison/">@typescript-eslint/no-unsafe-enum-comparison</a></h3>
 <p>Disallow comparing an enum value with a non-enum value</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1357,7 +1357,7 @@ export const isActive = (status: Status): boolean =&gt; status === 'active'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-function-type" data-search="@typescript-eslint/no-unsafe-function-type disallow using the unsafe built-in function type">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-function-type">@typescript-eslint/no-unsafe-function-type</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-function-type/">@typescript-eslint/no-unsafe-function-type</a></h3>
 <p>Disallow using the unsafe built-in Function type</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1378,7 +1378,7 @@ export const isActive = (status: Status): boolean =&gt; status === 'active'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-member-access" data-search="@typescript-eslint/no-unsafe-member-access disallow member access on a value with type `any`">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-member-access">@typescript-eslint/no-unsafe-member-access</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-member-access/">@typescript-eslint/no-unsafe-member-access</a></h3>
 <p>Disallow member access on a value with type `any`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1405,7 +1405,7 @@ export const isActive = (status: Status): boolean =&gt; status === 'active'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-return" data-search="@typescript-eslint/no-unsafe-return disallow returning a value with type `any` from a function">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-return">@typescript-eslint/no-unsafe-return</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-return/">@typescript-eslint/no-unsafe-return</a></h3>
 <p>Disallow returning a value with type `any` from a function</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1426,7 +1426,7 @@ export const isActive = (status: Status): boolean =&gt; status === 'active'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unsafe-unary-minus" data-search="@typescript-eslint/no-unsafe-unary-minus require unary negation to take a number">
-<h3><a href="https://typescript-eslint.io/rules/no-unsafe-unary-minus">@typescript-eslint/no-unsafe-unary-minus</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unsafe-unary-minus/">@typescript-eslint/no-unsafe-unary-minus</a></h3>
 <p>Require unary negation to take a number</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1443,7 +1443,7 @@ export const isActive = (status: Status): boolean =&gt; status === 'active'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unused-expressions" data-search="@typescript-eslint/no-unused-expressions disallow unused expressions">
-<h3><a href="https://typescript-eslint.io/rules/no-unused-expressions">@typescript-eslint/no-unused-expressions</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unused-expressions/">@typescript-eslint/no-unused-expressions</a></h3>
 <p>Disallow unused expressions</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1470,7 +1470,7 @@ export const isActive = (status: Status): boolean =&gt; status === 'active'
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-unused-vars" data-search="@typescript-eslint/no-unused-vars disallow unused variables">
-<h3><a href="https://typescript-eslint.io/rules/no-unused-vars">@typescript-eslint/no-unused-vars</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-unused-vars/">@typescript-eslint/no-unused-vars</a></h3>
 <p>Disallow unused variables</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1494,7 +1494,7 @@ export const load = (file: string): Promise&lt;string&gt; =&gt; readFile(file, '
 </div>
 </article>
 <article class="rule" id="typescript-eslint-no-wrapper-object-types" data-search="@typescript-eslint/no-wrapper-object-types disallow using confusing built-in primitive class wrappers">
-<h3><a href="https://typescript-eslint.io/rules/no-wrapper-object-types">@typescript-eslint/no-wrapper-object-types</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/no-wrapper-object-types/">@typescript-eslint/no-wrapper-object-types</a></h3>
 <p>Disallow using confusing built-in primitive class wrappers</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1511,7 +1511,7 @@ export const load = (file: string): Promise&lt;string&gt; =&gt; readFile(file, '
 </div>
 </article>
 <article class="rule" id="typescript-eslint-non-nullable-type-assertion-style" data-search="@typescript-eslint/non-nullable-type-assertion-style enforce non-null assertions over explicit type assertions">
-<h3><a href="https://typescript-eslint.io/rules/non-nullable-type-assertion-style">@typescript-eslint/non-nullable-type-assertion-style</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/non-nullable-type-assertion-style/">@typescript-eslint/non-nullable-type-assertion-style</a></h3>
 <p>Enforce non-null assertions over explicit type assertions</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1532,7 +1532,7 @@ export const load = (file: string): Promise&lt;string&gt; =&gt; readFile(file, '
 </div>
 </article>
 <article class="rule" id="typescript-eslint-only-throw-error" data-search="@typescript-eslint/only-throw-error disallow throwing non-`error` values as exceptions">
-<h3><a href="https://typescript-eslint.io/rules/only-throw-error">@typescript-eslint/only-throw-error</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/only-throw-error/">@typescript-eslint/only-throw-error</a></h3>
 <p>Disallow throwing non-`Error` values as exceptions</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1557,7 +1557,7 @@ export const load = (file: string): Promise&lt;string&gt; =&gt; readFile(file, '
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-as-const" data-search="@typescript-eslint/prefer-as-const enforce the use of `as const` over literal type">
-<h3><a href="https://typescript-eslint.io/rules/prefer-as-const">@typescript-eslint/prefer-as-const</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-as-const/">@typescript-eslint/prefer-as-const</a></h3>
 <p>Enforce the use of `as const` over literal type</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1574,7 +1574,7 @@ export const load = (file: string): Promise&lt;string&gt; =&gt; readFile(file, '
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-find" data-search="@typescript-eslint/prefer-find enforce the use of array.prototype.find() over array.prototype.filter() followed by [0] when looking for a single result">
-<h3><a href="https://typescript-eslint.io/rules/prefer-find">@typescript-eslint/prefer-find</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-find/">@typescript-eslint/prefer-find</a></h3>
 <p>Enforce the use of Array.prototype.find() over Array.prototype.filter() followed by [0] when looking for a single result</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1597,7 +1597,7 @@ export const findUser = (users: Array&lt;User&gt;, id: string): User | undefined
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-for-of" data-search="@typescript-eslint/prefer-for-of enforce the use of `for-of` loop over the standard `for` loop where possible">
-<h3><a href="https://typescript-eslint.io/rules/prefer-for-of">@typescript-eslint/prefer-for-of</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-for-of/">@typescript-eslint/prefer-for-of</a></h3>
 <p>Enforce the use of `for-of` loop over the standard `for` loop where possible</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1630,7 +1630,7 @@ export const findUser = (users: Array&lt;User&gt;, id: string): User | undefined
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-function-type" data-search="@typescript-eslint/prefer-function-type enforce using function types instead of interfaces with call signatures">
-<h3><a href="https://typescript-eslint.io/rules/prefer-function-type">@typescript-eslint/prefer-function-type</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-function-type/">@typescript-eslint/prefer-function-type</a></h3>
 <p>Enforce using function types instead of interfaces with call signatures</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1649,7 +1649,7 @@ export const findUser = (users: Array&lt;User&gt;, id: string): User | undefined
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-includes" data-search="@typescript-eslint/prefer-includes enforce `includes` method over `indexof` method">
-<h3><a href="https://typescript-eslint.io/rules/prefer-includes">@typescript-eslint/prefer-includes</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-includes/">@typescript-eslint/prefer-includes</a></h3>
 <p>Enforce `includes` method over `indexOf` method</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1666,7 +1666,7 @@ export const findUser = (users: Array&lt;User&gt;, id: string): User | undefined
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-namespace-keyword" data-search="@typescript-eslint/prefer-namespace-keyword require using `namespace` keyword over `module` keyword to declare custom typescript modules">
-<h3><a href="https://typescript-eslint.io/rules/prefer-namespace-keyword">@typescript-eslint/prefer-namespace-keyword</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-namespace-keyword/">@typescript-eslint/prefer-namespace-keyword</a></h3>
 <p>Require using `namespace` keyword over `module` keyword to declare custom TypeScript modules</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1687,7 +1687,7 @@ export const findUser = (users: Array&lt;User&gt;, id: string): User | undefined
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-nullish-coalescing" data-search="@typescript-eslint/prefer-nullish-coalescing enforce using the nullish coalescing operator instead of logical assignments or chaining">
-<h3><a href="https://typescript-eslint.io/rules/prefer-nullish-coalescing">@typescript-eslint/prefer-nullish-coalescing</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-nullish-coalescing/">@typescript-eslint/prefer-nullish-coalescing</a></h3>
 <p>Enforce using the nullish coalescing operator instead of logical assignments or chaining</p>
 <p><span class="badge">Not auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1708,7 +1708,7 @@ export const findUser = (users: Array&lt;User&gt;, id: string): User | undefined
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-optional-chain" data-search="@typescript-eslint/prefer-optional-chain enforce using concise optional chain expressions instead of chained logical ands, negated logical ors, or empty objects">
-<h3><a href="https://typescript-eslint.io/rules/prefer-optional-chain">@typescript-eslint/prefer-optional-chain</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-optional-chain/">@typescript-eslint/prefer-optional-chain</a></h3>
 <p>Enforce using concise optional chain expressions instead of chained logical ands, negated logical ors, or empty objects</p>
 <p><span class="badge fix">🔧 Auto-fixable</span><span class="badge sug">💡 Suggestions</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1730,7 +1730,7 @@ export const cityOf = (user: User | undefined): string | undefined =&gt;
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-promise-reject-errors" data-search="@typescript-eslint/prefer-promise-reject-errors require using error objects as promise rejection reasons">
-<h3><a href="https://typescript-eslint.io/rules/prefer-promise-reject-errors">@typescript-eslint/prefer-promise-reject-errors</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-promise-reject-errors/">@typescript-eslint/prefer-promise-reject-errors</a></h3>
 <p>Require using Error objects as Promise rejection reasons</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1747,7 +1747,7 @@ export const cityOf = (user: User | undefined): string | undefined =&gt;
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-regexp-exec" data-search="@typescript-eslint/prefer-regexp-exec enforce `regexp#exec` over `string#match` if no global flag is provided">
-<h3><a href="https://typescript-eslint.io/rules/prefer-regexp-exec">@typescript-eslint/prefer-regexp-exec</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-regexp-exec/">@typescript-eslint/prefer-regexp-exec</a></h3>
 <p>Enforce `RegExp#exec` over `String#match` if no global flag is provided</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1764,7 +1764,7 @@ export const cityOf = (user: User | undefined): string | undefined =&gt;
 </div>
 </article>
 <article class="rule" id="typescript-eslint-prefer-string-starts-ends-with" data-search="@typescript-eslint/prefer-string-starts-ends-with enforce using `string#startswith` and `string#endswith` over other equivalent methods of checking substrings">
-<h3><a href="https://typescript-eslint.io/rules/prefer-string-starts-ends-with">@typescript-eslint/prefer-string-starts-ends-with</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/prefer-string-starts-ends-with/">@typescript-eslint/prefer-string-starts-ends-with</a></h3>
 <p>Enforce using `String#startsWith` and `String#endsWith` over other equivalent methods of checking substrings</p>
 <p><span class="badge fix">🔧 Auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1781,7 +1781,7 @@ export const cityOf = (user: User | undefined): string | undefined =&gt;
 </div>
 </article>
 <article class="rule" id="typescript-eslint-restrict-plus-operands" data-search="@typescript-eslint/restrict-plus-operands require both operands of addition to be the same type and be `bigint`, `number`, or `string`">
-<h3><a href="https://typescript-eslint.io/rules/restrict-plus-operands">@typescript-eslint/restrict-plus-operands</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/restrict-plus-operands/">@typescript-eslint/restrict-plus-operands</a></h3>
 <p>Require both operands of addition to be the same type and be `bigint`, `number`, or `string`</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1798,7 +1798,7 @@ export const cityOf = (user: User | undefined): string | undefined =&gt;
 </div>
 </article>
 <article class="rule" id="typescript-eslint-restrict-template-expressions" data-search="@typescript-eslint/restrict-template-expressions enforce template literal expressions to be of `string` type">
-<h3><a href="https://typescript-eslint.io/rules/restrict-template-expressions">@typescript-eslint/restrict-template-expressions</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/restrict-template-expressions/">@typescript-eslint/restrict-template-expressions</a></h3>
 <p>Enforce template literal expressions to be of `string` type</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1815,7 +1815,7 @@ export const cityOf = (user: User | undefined): string | undefined =&gt;
 </div>
 </article>
 <article class="rule" id="typescript-eslint-triple-slash-reference" data-search="@typescript-eslint/triple-slash-reference disallow certain triple slash directives in favor of es6-style import declarations">
-<h3><a href="https://typescript-eslint.io/rules/triple-slash-reference">@typescript-eslint/triple-slash-reference</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/triple-slash-reference/">@typescript-eslint/triple-slash-reference</a></h3>
 <p>Disallow certain triple slash directives in favor of ES6-style import declarations</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
@@ -1837,7 +1837,7 @@ export const debug = false
 </div>
 </article>
 <article class="rule" id="typescript-eslint-unbound-method" data-search="@typescript-eslint/unbound-method enforce unbound methods are called with their expected scope">
-<h3><a href="https://typescript-eslint.io/rules/unbound-method">@typescript-eslint/unbound-method</a></h3>
+<h3><a href="https://typescript-eslint.io/rules/unbound-method/">@typescript-eslint/unbound-method</a></h3>
 <p>Enforce unbound methods are called with their expected scope</p>
 <p><span class="badge">Not auto-fixable</span></p>
 <table><thead><tr><th>Default</th><th>React</th><th>React Web</th><th>Turbo addon</th></tr></thead><tbody><tr><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td><td class="sev sev-error">error</td></tr></tbody></table>
