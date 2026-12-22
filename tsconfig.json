@@ -2,8 +2,10 @@
   "compilerOptions": {
     "target": "es2025",
     "lib": ["es2025"],
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
+    // Not nodenext, which turns esModuleInterop on: the import-x rules read it from here, and the
+    // incorrect example of import-x/default would then pass rules:check
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "types": ["node"],
     "noEmit": true,
     "strict": true,
