@@ -4,12 +4,17 @@ name: Rules Page
 # main. A push made with GITHUB_TOKEN starts no new workflow run, so the commit
 # below cannot trigger CI or another release.
 on:
+  # Safe here: it runs only after the release, on main, and checks out main itself, never the
+  # code of the run that started it
   workflow_run:
+    # zizmor: ignore[dangerous-triggers]
     workflows: ['Release and Publish']
     types: [completed]
     branches:
       - main
   workflow_dispatch:
+
+permissions: {}
 
 concurrency:
   group: ${{ github.workflow }}

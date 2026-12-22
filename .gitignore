@@ -132,3 +132,5 @@ typings/
 # ignore .vscode.
 !.vscode/
 !.vscode/**
+.stryker-tmp/
+reports/
