@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.2.2](https://github.com/theodrosyimer/eslint-config/compare/3.2.1...3.2.2) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **deps:** pin dependencies ([#29](https://github.com/theodrosyimer/eslint-config/issues/29)) ([f717d05](https://github.com/theodrosyimer/eslint-config/commit/f717d059a0ea60b7faa7a31cd9725951b0350c35))
+
+### 📚 Documentation
+
+* regenerate rules page ([a64103f](https://github.com/theodrosyimer/eslint-config/commit/a64103ff208cb1a6264a698a5f67fbaf3cec9a71))
+
+### 💎 Style Changes
+
+* format README.md and pnpm-workspace.yaml with Prettier ([d88cbf3](https://github.com/theodrosyimer/eslint-config/commit/d88cbf3d32bccb86155eb5c989a6eaf5f989ae02))
+* quote pnpm-workspace.yaml as oxfmt does ([dc1836b](https://github.com/theodrosyimer/eslint-config/commit/dc1836b6eeb9b9a1b92c0a6803ca3197b227362d))
+
+### ♻️ Code Refactoring
+
+* import typescript-eslint by name ([4e6be84](https://github.com/theodrosyimer/eslint-config/commit/4e6be84f5698ca89729c2d7bb68239d33484c825))
+
 ## [3.2.1](https://github.com/theodrosyimer/eslint-config/compare/3.2.0...3.2.1) (2026-12-10)
 
 ## [3.2.0](https://github.com/theodrosyimer/eslint-config/compare/3.1.1...3.2.0) (2026-11-14)
