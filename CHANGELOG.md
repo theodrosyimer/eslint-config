@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.2.3](https://github.com/theodrosyimer/eslint-config/compare/3.2.2...3.2.3) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **deps:** pin dependencies ([#30](https://github.com/theodrosyimer/eslint-config/issues/30)) ([4eafc7f](https://github.com/theodrosyimer/eslint-config/commit/4eafc7f9a299ef805d8da1cb4faf03bc2ae8825f))
+
 ## [3.2.2](https://github.com/theodrosyimer/eslint-config/compare/3.2.1...3.2.2) (2026-12-28)
 
 ### 🐛 Bug Fixes
